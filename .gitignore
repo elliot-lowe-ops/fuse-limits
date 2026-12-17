@@ -1,0 +1,5 @@
+# Only the encrypted page belongs in this repo.
+*
+!.gitignore
+!README.md
+!index.html
